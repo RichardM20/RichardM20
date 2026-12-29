@@ -18,11 +18,14 @@ I have over 5 years of experience building web and cross-platform products, from
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [Alguien](https://alguiencerca-inicio.web.app) | App that connects people with nearby help: requests, chat and reviews | Flutter, Firebase |
+| [NextBarber](https://nextbarbr.web.app) | Booking and queue management app for barbershops | Flutter, BLoC, Firebase, Cloudflare Workers |
 | [Portfolio](https://github.com/RichardM20/Portfolio) | My personal site | React, TypeScript, Vite, Tailwind CSS |
-| TodoPro ([web](https://github.com/RichardM20/todopro-frontend), [API](https://github.com/RichardM20/todopro-api)) | Task manager with user accounts and its own REST API | Next.js, Node.js, Express, MongoDB |
-| [PKM Dex](https://github.com/RichardM20/pkm-dex) | Pokédex with filters by region | Flutter, Riverpod |
 
-**Flutter packages on pub.dev:** [list_selection_widget](https://pub.dev/packages/list_selection_widget), [animated_toast](https://pub.dev/packages/animated_toast) and [number_paginated_list](https://pub.dev/packages/number_paginated_list).
+### Flutter packages on pub.dev
+
+- [list_selection_widget](https://pub.dev/packages/list_selection_widget): dropdown list with single and multiple selection
+- [animated_toast](https://pub.dev/packages/animated_toast): customizable animated toast messages
+- [number_paginated_list](https://pub.dev/packages/number_paginated_list): list with numbered pagination
 
 ## Stack
 
